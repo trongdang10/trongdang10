@@ -18,9 +18,9 @@ flowchart LR
     D --> E["Looker Studio<br/>sales dashboard"]
 ```
 
-### Event compliance check
+### [Event compliance check](https://github.com/trongdang10/event-compliance-prototype)
 
-*Python, Streamlit, SQLite · private repository*
+*Python, Streamlit, SQLite*
 
 Companies that invite business partners to events need to track how much value each guest receives per year. This prototype checks guest lists against annual limits, sends exceptions to a second person for approval and recalculates costs after the event. It uses synthetic data only and has 492 automated tests.
 
